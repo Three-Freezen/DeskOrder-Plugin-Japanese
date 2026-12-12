@@ -6,14 +6,14 @@
     "en": "Japanese (full translation)"
   },
   "summary": {
-    "zh": "DeskOrder 界面的日语全量翻译：967 条词条全部译出，覆盖设置、分区、面板、组件、插件市场与所有属性面板。",
-    "en": "Complete Japanese translation of the DeskOrder UI — all 967 strings, from settings and zones to the plugin marketplace and every property panel."
+    "zh": "DeskOrder 界面的日语全量翻译：1143 条词条全部译出，覆盖设置、分区、面板、组件、插件市场与所有属性面板。",
+    "en": "Complete Japanese translation of the DeskOrder UI — all 1143 strings, from settings and zones to the plugin marketplace and every property panel."
   },
   "description": {
-    "zh": "由 DeskOrder 官方维护的日语语言包，覆盖宿主全部 967 条词条（覆盖率 100%），不依赖英文回退。\n\n术语统一（ゾーン／パネル／ウィジェット／プラグイン／プリセット 等），按钮用体言止め、说明句用です・ます調，符合 Windows 日语 UI 习惯。\n\n纯数据包，不执行任何代码。安装后在「设置 → 语言」里选择「日本語」即可切换。",
-    "en": "The official Japanese language pack for DeskOrder, translating all 967 host strings (100% coverage, no English fallback).\n\nTerminology is unified (ゾーン / パネル / ウィジェット / プラグイン / プリセット …), labels use noun phrases and sentences use polite です・ます style, following Windows Japanese UI conventions.\n\nDeclarative data only — no code is executed. Install it, then pick 日本語 under Settings → Language."
+    "zh": "由 DeskOrder 官方维护的日语语言包，覆盖宿主全部 1143 条词条（覆盖率 100%），不依赖英文回退。\n\n术语统一（ゾーン／パネル／ウィジェット／プラグイン／プリセット 等），按钮用体言止め、说明句用です・ます調，符合 Windows 日语 UI 习惯。\n\n纯数据包，不执行任何代码。安装后在「设置 → 语言」里选择「日本語」即可切换。",
+    "en": "The official Japanese language pack for DeskOrder, translating all 1143 host strings (100% coverage, no English fallback).\n\nTerminology is unified (ゾーン / パネル / ウィジェット / プラグイン / プリセット …), labels use noun phrases and sentences use polite です・ます style, following Windows Japanese UI conventions.\n\nDeclarative data only — no code is executed. Install it, then pick 日本語 under Settings → Language."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Three-Freezen",
     "github": "Three-Freezen"
@@ -22,7 +22,7 @@
   "license": "Apache-2.0",
   "kind": "language",
   "apiVersion": 0,
-  "minAppVersion": "1.0.27",
+  "minAppVersion": "1.2.6",
   "language": {
     "code": "ja",
     "nativeName": "日本語",
@@ -34,7 +34,7 @@
   },
   "icon": "icon.png",
   "changelog": {
-    "zh": "首个版本：967 条词条的日语全量翻译。",
-    "en": "First release: full Japanese translation of all 967 strings."
+    "zh": "补全宿主 1.2.6 的全部 1143 条词条：新增 178 条（插件市场 GitHub 直装 / 批量更新、插件设置、外观包指针面盘与像素律动、设置页插件分区、桌面右键菜单等），移除 2 条已废弃词条，并按当前中文原文修正 5 条旧译文。",
+    "en": "Bring the pack up to all 1143 host strings in DeskOrder 1.2.6: 178 new entries (GitHub install / batch updates, plugin settings, appearance-pack clock faces and pixel rhythm styles, the plugins section in Settings, the desktop context menu …), 2 obsolete keys dropped, and 5 older translations refreshed against the current Chinese source."
   }
 }

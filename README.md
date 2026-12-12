@@ -5,9 +5,9 @@ DeskOrder の UI を**日本語に完全翻訳**する公式の言語パック�
 | | |
 |---|---|
 | 言語 | 日本語（`ja`） |
-| カバー率 | **967 / 967 語（100%）** — 英語へのフォールバックなし |
-| 対応 DeskOrder | 1.0.27 以降 |
-| パッケージ | `lang-ja-full-1.0.0.dopkg`（署名付き） |
+| カバー率 | **1143 / 1143 語（100%）** — 英語へのフォールバックなし |
+| 対応 DeskOrder | 1.2.6 以降 |
+| パッケージ | `lang-ja-full-1.0.1.dopkg`（署名付き） |
 | ライセンス | Apache-2.0 |
 
 ## スクリーンショット
@@ -27,8 +27,13 @@ DeskOrder の UI を**日本語に完全翻訳**する公式の言語パック�
 3. **設定 → 言語** で **日本語** を選ぶ
 4. すぐに切り替わります（再起動は不要）
 
-手動で入れる場合は、リリースページの `lang-ja-full-1.0.0.dopkg` を
+手動で入れる場合は、リリースページの `lang-ja-full-1.0.1.dopkg` を
 **プラグイン → ファイルからインポート…** で読み込んでください。
+
+## 更新履歴
+
+- **1.0.1**（2026-12-12）: ホスト 1.2.6 の全 1143 語に追従。新規 178 語（プラグインマーケットの GitHub 直インストール / 一括更新、プラグイン設定、外観パックのアナログ文字盤・ピクセルバー、設定のプラグインセクション、デスクトップ右クリックメニューなど）、廃止された 2 キーを削除、原文が変わった 5 語を修正。
+- **1.0.0**（2026-11-14）: 初回リリース（967 語、100%）。
 
 ## 翻訳方針
 
@@ -94,7 +99,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File plugin-community\tools\build
 
 The official Japanese language pack for [DeskOrder](https://github.com/Three-Freezen/DeskOrder) — a desktop
 icon organizer and beautifier for Windows. It is a declarative pack (no code is executed) and translates
-**all 967 host strings (100% coverage)** with consistent terminology and natural Japanese UI phrasing.
+**all 1143 host strings (100% coverage)** with consistent terminology and natural Japanese UI phrasing.
 
 Install it from **Plugins → Marketplace**, then pick **日本語** under **Settings → Language**.
 
